@@ -1,0 +1,10 @@
+Experiment 14: Usage of strcat() function
+Source: 10_Practical_Programs/Lab_04_Strings/14_Concat.c
+
+--- Input ---
+race
+car
+
+--- Output ---
+racecar
+

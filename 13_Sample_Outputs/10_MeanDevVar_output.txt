@@ -1,0 +1,12 @@
+Experiment 10: Mean, Variance, and Deviation of an Array
+Source: 10_Practical_Programs/Lab_03_Arrays_and_Matrices/10_MeanDevVar.c
+
+--- Input ---
+5
+12.3 34.3 45.6 21.6 66.6
+
+--- Output ---
+Enter the number of values: Enter values : Mean = 36.08
+Variance = 360.09
+Deviation = 18.98
+

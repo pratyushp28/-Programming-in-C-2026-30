@@ -1,0 +1,13 @@
+Experiment 1: Arithmetic Operations
+Source: 10_Practical_Programs/Lab_01_Operators/01_arithmeticOperations.c
+
+--- Input ---
+9 8
+
+--- Output ---
+17
+1
+72
+1
+1
+

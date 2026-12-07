@@ -1,0 +1,13 @@
+Experiment 19: Distance Addition Calculation
+Source: 10_Practical_Programs/Lab_06_Structures/19_Distance.c
+
+--- Input ---
+34
+2.4
+23
+8.6
+
+--- Output ---
+Enter 1st distance 
+feet: inch: Enter 2nd distance 
+feet: inch: Sum of distances = 57'-11.0"

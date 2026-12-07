@@ -1,0 +1,12 @@
+Experiment 21: Usage of Unions
+Source: 10_Practical_Programs/Lab_07_Unions/21_demounions.c
+
+--- Input ---
+2
+10
+
+--- Output ---
+x: After making x = 2:
+x= 2 y= 2
+y: After making y = 10:
+x= 10 y= 10

@@ -1,0 +1,10 @@
+Experiment 22: Area and Circumference of a Circle using Pointers
+Source: 10_Practical_Programs/Lab_08_Pointers/22_areaPerimeter.c
+
+--- Input ---
+5
+
+--- Output ---
+78.50
+31.40
+

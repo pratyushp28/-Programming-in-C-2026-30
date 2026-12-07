@@ -1,0 +1,13 @@
+Experiment 20: CGPA Using Structure
+Source: 10_Practical_Programs/Lab_06_Structures/20_structureCGPA.c
+
+--- Input ---
+David kim
+40 35 45 30 38
+
+--- Output ---
+Transcript
+Name: David kim
+CGPA: 1.88
+Class: Fail
+

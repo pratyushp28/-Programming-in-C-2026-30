@@ -1,0 +1,13 @@
+Experiment 13: Lower Triangular Matrix
+Source: 10_Practical_Programs/Lab_03_Arrays_and_Matrices/13_lowertriangularMatrix.c
+
+--- Input ---
+3 3
+2 0 0
+1 2 0
+4 1 2
+
+--- Output ---
+Enter no of rows, columns: Enter elements of matrix:
+Lower triangular matrix
+

@@ -1,0 +1,9 @@
+Experiment 7: Roots and Nature of Quadratic Equation
+Source: 10_Practical_Programs/Lab_02_Branching_and_Digits/07_quad.c
+
+--- Input ---
+3 7 9
+
+--- Output ---
+Enter coefficients a, b and c: root1 = -1.17+1.28i and root2 = -1.17-1.28i
+

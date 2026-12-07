@@ -1,0 +1,9 @@
+Experiment 15: Usage of strcpy() function
+Source: 10_Practical_Programs/Lab_04_Strings/15_Copy.c
+
+--- Input ---
+Hello World
+
+--- Output ---
+Hello World
+

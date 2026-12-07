@@ -1,0 +1,9 @@
+Experiment 5: Weekday Number Using Switch-Case
+Source: 10_Practical_Programs/Lab_02_Branching_and_Digits/05_Weekday.c
+
+--- Input ---
+6
+
+--- Output ---
+Saturday
+

@@ -1,0 +1,9 @@
+Experiment 9: Sum of Digits of a Five Digit Number
+Source: 10_Practical_Programs/Lab_02_Branching_and_Digits/09_sum.c
+
+--- Input ---
+10564
+
+--- Output ---
+16
+

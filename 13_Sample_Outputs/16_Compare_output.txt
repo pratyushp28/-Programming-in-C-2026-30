@@ -1,0 +1,10 @@
+Experiment 16: Usage of strcmp() Function
+Source: 10_Practical_Programs/Lab_04_Strings/16_Compare.c
+
+--- Input ---
+Hello
+World
+
+--- Output ---
+str1 is less than str2
+

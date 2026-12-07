@@ -1,0 +1,10 @@
+Experiment 17: Prime and Armstrong Using Built-In Function
+Source: 10_Practical_Programs/Lab_05_Functions_and_Recursion/17_PrimeArmstrong.c
+
+--- Input ---
+153
+
+--- Output ---
+153 is not prime
+153 is Armstrong
+

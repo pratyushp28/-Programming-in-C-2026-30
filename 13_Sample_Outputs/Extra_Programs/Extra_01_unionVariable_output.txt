@@ -1,0 +1,11 @@
+Extra Program 1: Print Union Variables (not on the experiment list)
+Source: 10_Practical_Programs/Extra_Programs/Extra_01_unionVariable.c
+
+--- Input ---
+8
+8.9
+
+--- Output ---
+8
+8.9
+

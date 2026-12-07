@@ -1,0 +1,11 @@
+Experiment 2: Logical Operators
+Source: 10_Practical_Programs/Lab_01_Operators/02_logicalOperators.c
+
+--- Input ---
+15 6
+
+--- Output ---
+Enter numbers: Both are positive
+15,6 != 5
+15 > 10
+

@@ -1,0 +1,11 @@
+Experiment 11: Array Sum of Positives and Negatives
+Source: 10_Practical_Programs/Lab_03_Arrays_and_Matrices/11_Array_Sum_of_PositivesNegatives.c
+
+--- Input ---
+5
+1 -2 3 -4 5
+
+--- Output ---
+9
+-6
+

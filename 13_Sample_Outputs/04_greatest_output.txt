@@ -1,0 +1,11 @@
+Experiment 4: Greatest of Three Numbers using a Ternary Operator
+Source: 10_Practical_Programs/Lab_01_Operators/04_greatest.c
+
+--- Input ---
+8
+9
+90
+
+--- Output ---
+num1: num2: num3: Greatest number: 90
+
